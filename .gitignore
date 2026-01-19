@@ -1,0 +1,21 @@
+# Odoo
+*.pyc
+*.pyo
+/odoo/data/
+/odoo/config/
+
+# Node.js
+node_modules/
+.next/
+out/
+build/
+.env
+.env.local
+
+# Docker
+.docker_data/
+*.log
+
+# Misc
+.DS_Store
+Thumbs.db
